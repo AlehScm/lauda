@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' file: data: blob: https: http:">
+<title>Lauda</title>
+<link rel="stylesheet" href="editor.css">
+</head>
+<body>
+<header id="barra">
+  <button id="btn-menu" title="Menu" aria-label="Menu"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14"/></svg></button>
+  <button id="btn-sumario" title="Sumário (Ctrl+\)" aria-label="Sumário" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h9M6 10h9M6 15h6"/></svg></button>
+  <div id="titulo"><span id="nome"></span><span id="estado" role="status"></span></div>
+  <button id="btn-codigo" title="Alternar entre texto formatado e código Markdown (Ctrl+/)" aria-pressed="false">Código</button>
+</header>
+<div id="aviso" role="alert" hidden>
+  <span>Este arquivo foi alterado por outro programa.</span>
+  <button id="aviso-recarregar">Recarregar e perder o que mudei</button>
+  <button id="aviso-manter">Continuar com o meu texto</button>
+</div>
+<main>
+  <nav id="sumario" aria-label="Sumário"></nav>
+  <div id="palco">
+    <div id="folha"></div>
+    <div id="codigo" hidden></div>
+    <form id="busca" role="search" hidden>
+      <input id="busca-texto" type="text" placeholder="Localizar no texto" aria-label="Localizar no texto" spellcheck="false">
+      <span id="busca-total" aria-live="polite"></span>
+      <button type="button" id="busca-anterior" title="Anterior (Shift+Enter)" aria-label="Anterior"><svg viewBox="0 0 20 20"><path d="M5 12l5-5 5 5"/></svg></button>
+      <button type="submit" title="Próximo (Enter)" aria-label="Próximo"><svg viewBox="0 0 20 20"><path d="M5 8l5 5 5-5"/></svg></button>
+      <button type="button" id="busca-fechar" title="Fechar (Esc)" aria-label="Fechar"><svg viewBox="0 0 20 20"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
+    </form>
+  </div>
+</main>
+<script src="editor.js"></script>
+</body>
+</html>
