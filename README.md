@@ -38,3 +38,7 @@ npm run dist
 `npm run dist` gera o instalador em `instalador/`. Se o Electron não for baixado na instalação, rode `node node_modules/electron/install.js`.
 
 Feito com [Electron](https://www.electronjs.org/) e [Milkdown](https://milkdown.dev/).
+
+## Licença
+
+[MIT](LICENSE)
